@@ -1,0 +1,190 @@
+{
+  "kind": "singleType",
+  "collectionName": "brand_colors",
+  "info": {
+    "singularName": "brand-color",
+    "pluralName": "brand-colors",
+    "displayName": "Brand Colors",
+    "description": "Material Design 3 brand color system"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "primary": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#2b9d1d"
+    },
+    "onPrimary": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#ffffff"
+    },
+    "primaryContainer": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#b8f0ad"
+    },
+    "onPrimaryContainer": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#002201"
+    },
+    "secondary": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#d4af37"
+    },
+    "onSecondary": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#1a1a1a"
+    },
+    "secondaryContainer": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#fff4d9"
+    },
+    "onSecondaryContainer": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#3d2f00"
+    },
+    "tertiary": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#1a1a1a"
+    },
+    "onTertiary": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#ffffff"
+    },
+    "tertiaryContainer": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#3d3d3d"
+    },
+    "onTertiaryContainer": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#e5e5e5"
+    },
+    "error": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#ba1a1a"
+    },
+    "onError": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#ffffff"
+    },
+    "errorContainer": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#ffdad6"
+    },
+    "onErrorContainer": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#410002"
+    },
+    "surface": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#fefefe"
+    },
+    "onSurface": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#1c1c1c"
+    },
+    "surfaceVariant": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#e7e7e7"
+    },
+    "onSurfaceVariant": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#5f5f5f"
+    },
+    "outline": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#c7c7c7"
+    },
+    "outlineVariant": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#e0e0e0"
+    },
+    "shadow": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#000000"
+    },
+    "scrim": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#000000"
+    },
+    "inverseSurface": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#1c1c1c"
+    },
+    "inverseOnSurface": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#f4f4f4"
+    },
+    "inversePrimary": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#9bdc8f"
+    },
+    "background": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#f8fdf7"
+    },
+    "onBackground": {
+      "type": "customField",
+      "customField": "plugin::color-picker.color",
+      "required": true,
+      "default": "#1a1c1a"
+    }
+  }
+}

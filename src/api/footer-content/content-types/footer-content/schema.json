@@ -1,0 +1,68 @@
+{
+  "kind": "singleType",
+  "collectionName": "footer_contents",
+  "info": {
+    "singularName": "footer-content",
+    "pluralName": "footer-contents",
+    "displayName": "Footer Content",
+    "description": "Footer content configuration"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "brandName": {
+      "type": "string",
+      "required": true,
+      "default": "FamiliaCuts"
+    },
+    "brandType": {
+      "type": "enumeration",
+      "enum": ["text", "image"],
+      "required": true,
+      "default": "image"
+    },
+    "brandLogo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "brandLogoAlt": {
+      "type": "string",
+      "required": false,
+      "default": "FamiliaCuts Logo"
+    },
+    "brandLogoMaxWidth": {
+      "type": "string",
+      "required": false,
+      "default": "200px"
+    },
+    "brandDescription": {
+      "type": "text",
+      "required": true,
+      "default": "Your style, our passion. Experience and quality in every service."
+    },
+    "address": {
+      "type": "string",
+      "required": true,
+      "default": "123 Main Street, City"
+    },
+    "phone": {
+      "type": "string",
+      "required": true,
+      "default": "+1 (234) 567-8900"
+    },
+    "email": {
+      "type": "email",
+      "required": true,
+      "default": "info@barbershop.com"
+    },
+    "copyright": {
+      "type": "string",
+      "required": true,
+      "default": "© 2025 FamiliaCuts. All rights reserved."
+    }
+  }
+}

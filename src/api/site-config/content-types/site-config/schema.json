@@ -1,0 +1,36 @@
+{
+  "kind": "singleType",
+  "collectionName": "site_configs",
+  "info": {
+    "singularName": "site-config",
+    "pluralName": "site-configs",
+    "displayName": "Site Config",
+    "description": "Global site configuration"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "default": "FamiliaCuts"
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "default": "FamiliaCuts - Your style, our passion"
+    },
+    "description": {
+      "type": "text",
+      "required": true,
+      "default": "The best barbershop in the city with premium services"
+    },
+    "language": {
+      "type": "string",
+      "required": true,
+      "default": "en"
+    }
+  }
+}

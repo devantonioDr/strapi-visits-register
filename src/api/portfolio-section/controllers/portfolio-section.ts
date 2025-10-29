@@ -1,0 +1,7 @@
+/**
+ * portfolio-section controller
+ */
+
+import { factories } from '@strapi/strapi';
+
+export default factories.createCoreController('api::portfolio-section.portfolio-section');

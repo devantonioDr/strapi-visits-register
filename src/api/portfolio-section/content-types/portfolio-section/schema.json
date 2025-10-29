@@ -1,0 +1,37 @@
+{
+  "kind": "singleType",
+  "collectionName": "portfolio_sections",
+  "info": {
+    "singularName": "portfolio-section",
+    "pluralName": "portfolio-sections",
+    "displayName": "Portfolio Section",
+    "description": "Portfolio section configuration"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "badge": {
+      "type": "string",
+      "required": true,
+      "default": "Our Work"
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "default": "PORTFOLIO"
+    },
+    "description": {
+      "type": "text",
+      "required": true,
+      "default": "Explore our portfolio featuring precision fades, tailored beard work, and creative design cuts crafted for every client."
+    },
+    "portfolioImages": {
+      "type": "media",
+      "multiple": true,
+      "required": false,
+      "allowedTypes": ["images"]
+    }
+  }
+}
